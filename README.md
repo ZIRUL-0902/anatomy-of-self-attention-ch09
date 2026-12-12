@@ -115,7 +115,3 @@ python scripts/generate_ch09_figures.py --results-only
 ~~~
 
 可用 `--output` 指定其他圖檔資料夾，以 `--results` 指定另一個 JSON 路徑。製圖與測試只載入本專案信任的 `lab-definition` 儲存格，請先審核任何外來 Notebook 的程式碼。計算來源是標記儲存格中的函式與輸入，製圖程式不依賴既有輸出，也不必重跑完整課程。相同環境可逐位元重現圖檔，不同字型或繪圖版本可能改變像素。
-
-### 整合至 Obsidian
-
-將五張 PNG 放入教材使用的附件目錄，保持原檔名。正文已有圖位，無須重複嵌入。依[整合檔](integration/lab05-obsidian-integration.md)更新原有 Lab 05 的存取資訊，保留 Table 9-12 與 Table 9-13。
